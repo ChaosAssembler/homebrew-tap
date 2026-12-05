@@ -1,8 +1,8 @@
 class Parlay < Formula
   desc "Enrich SBOMs with data from third party services"
   homepage "https://github.com/snyk/parlay/releases"
-  url "https://github.com/snyk/parlay/archive/refs/tags/v0.4.0.tar.gz"
-  sha256 "8cfa0876ebc64744d39b2dbec477a77e9e1cd76f9e110d407447eb9a27b1ec4d"
+  url "https://github.com/snyk/parlay/releases/download/v0.11.1/parlay-0.11.1.tar.gz"
+  sha256 "dd9a7ba54b31dc53e9f4c454a2e9369960c12ac45a48fd7df296221864131151"
   license "Apache-2.0"
 
   depends_on "go" => :build
